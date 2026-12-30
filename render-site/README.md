@@ -1,12 +1,19 @@
-# Soumya Shrivastava — Portfolio
+# Soumya Shrivastava — Portfolio Website
 
-Responsive static portfolio built with HTML and CSS. No build step or runtime dependencies are required.
+A responsive, static portfolio introducing **Soumya Shrivastava**, a 2026 Computer Science and Engineering graduate from NIMS Institute of Engineering and Technology, Jaipur, interested in AI agents, LLM applications, RAG, MCP, backend development and cloud engineering.
 
-## Deploy on Render
-- Service type: Static Site
-- Branch: render-portfolio
-- Root directory: render-site
-- Build command: leave empty
-- Publish directory: .
+## Live website
 
-This portfolio is maintained on a separate branch so the existing master branch and other deployments are not changed.
+**[Open Soumya's portfolio](https://soumya-ai-portfolio.onrender.com)**
+
+## Deployment
+
+This website is deployed as a Render Static Site.
+
+- Repository: `somyashri7/Portfolio`
+- Branch: `render-portfolio`
+- Root directory: `render-site`
+- Build command: none (plain HTML/CSS)
+- Publish directory: `.`
+
+The root README also contains an introduction, education and experience background, selected projects, technical skills and contact links.
